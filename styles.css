@@ -61,3 +61,24 @@ footer{background:#101f3b;padding:45px 7%}.footer-brand{font-size:17px}.whatsapp
 @media(max-width:850px){.hero{min-height:auto}.section{padding:75px 6%}.brand-name{font-size:15px}}
 @media(max-width:650px){.topbar{font-size:9px}.brand-name{font-size:12px}.brand-mark{border-radius:13px}.hero{padding:55px 6% 48px;gap:10px}.hero h1{font-size:49px}.hero-art{min-height:320px}.photo-placeholder{height:235px}.section{padding:62px 6%}.intro h2,.section h2{font-size:40px}.value-card{border-radius:15px}.grade-grid article{border-radius:15px}.memories-grid{gap:11px}.memory-art{height:135px}.admissions{padding-top:65px;padding-bottom:65px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.hero-copy,.hero-art{animation:rise-in .75s ease both}.hero-art{animation-delay:.12s}@keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}}
+
+
+/* M.J. International School — approved purple and yellow identity */
+:root{--green:#4b0878;--green2:#68139a;--ink:#29103d;--cream:#fffdf8;--orange:#e83e83;--yellow:#ffd629;--pink:#ffe3f0;--lilac:#f0ddff;--mint:#f5e9ff;--butter:#fff2b8;--muted:#725d7b}
+.topbar{background:#31004f;color:#fff8e6}
+.topbar a{color:#ffe13b}
+.brand{color:#4b0878}
+.brand-mark{background:#4b0878}
+.nav-cta{background:#4b0878}
+.button-yellow{background:#ffd629;color:#3d075e;box-shadow:0 5px 0 #e6b900}
+.button-green{background:#4b0878}
+.ticker{background:#4b0878;color:#fff}
+.academics{background:#3d075e;color:#fff}
+.grade-grid article{background:#5b1684}
+.admissions{background:linear-gradient(125deg,#39005d,#6b1597 65%,#8c27a8);color:#fff}
+.value-card.peach{background:#ffe2ed}.value-card.lilac{background:#ead9ff}.value-card.mint{background:#f4e7ff}.value-card.butter{background:#fff1b8}
+.section-tag{color:#7a299c}
+.photo-frame{border:8px solid #ffd629}
+.photo-ribbon{background:#4b0878;color:#fff}
+#menu{background:#ffd629;color:#3d075e}
+@media(max-width:760px){nav{background:#fffaf0}nav a{color:#3d075e}}
