@@ -90,3 +90,75 @@ footer{background:#101f3b;padding:45px 7%}.footer-brand{font-size:17px}.whatsapp
 .memories-grid.real-gallery figure img{display:block;width:100%;height:auto!important;max-height:520px;aspect-ratio:auto;object-fit:contain!important;background:#f5f1fa}
 .memories-grid.real-gallery figure figcaption{padding:12px 14px;font-size:14px;line-height:1.35}
 @media(max-width:650px){.memories-grid.real-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.memories-grid.real-gallery figure img{max-height:360px}.memories-grid.real-gallery figure figcaption{font-size:12px;padding:9px}}
+
+
+/* Mobile-first corrective pass — 14 Dec 2026 */
+html,body{max-width:100%;overflow-x:hidden}
+img{max-width:100%}
+@media(max-width:760px){
+  header{display:flex;flex-wrap:nowrap;gap:8px;padding:10px 4%;min-height:66px}
+  .brand{min-width:0;flex:1;gap:8px}
+  .brand-mark{flex:0 0 40px;width:40px;height:40px;font-size:17px}
+  .brand-name{min-width:0;font-size:clamp(10px,3.1vw,14px);line-height:1.15;overflow-wrap:anywhere}
+  .brand-name small{font-size:10px}
+  .language-toggle{flex:0 0 auto;margin:0 2px;padding:8px 9px;font-size:12px}
+  #menu{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;padding:0;font-size:21px}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;width:100%;padding:14px 5% 20px;gap:0;flex-direction:column;align-items:stretch}
+  nav.open{display:flex}
+  nav a{display:block;padding:12px 8px;font-size:15px}
+  nav .nav-cta{margin-top:6px;text-align:center}
+  .topbar{padding:7px 4%;font-size:10px;line-height:1.35;flex-wrap:wrap}
+  .topbar span:first-child{max-width:none}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding:42px 5% 38px;min-width:0}
+  .hero-copy,.hero-art,.photo-frame{min-width:0;max-width:100%}
+  .hero h1{font-size:clamp(36px,9.5vw,48px);line-height:1.06;overflow-wrap:break-word}
+  .hero-lead{font-size:15px;line-height:1.65}
+  .hero-actions{gap:12px;margin:20px 0;align-items:flex-start}
+  .button{max-width:100%;white-space:normal;text-align:center}
+  .hero-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:24px}
+  .hero-facts div{min-width:0;padding:0 7px;border-right:1px solid #ded9ca}
+  .hero-facts b{font-size:clamp(10px,2.8vw,12px);overflow-wrap:anywhere}
+  .hero-facts span{font-size:10px}
+  .hero-art{min-height:0;padding:8px 5px 26px}
+  .photo-frame{width:100%;padding:8px;border-radius:18px;transform:none}
+  .campus-photo{width:100%;height:auto;min-height:0;aspect-ratio:4/3;object-fit:cover;border-radius:13px}
+  .photo-caption{left:12px;right:12px;bottom:12px;padding:9px 11px;border-radius:10px}
+  .photo-caption b{font-size:14px}.photo-caption small{font-size:10px}.photo-caption span{font-size:11px}
+  .photo-ribbon{left:-4px;bottom:7px;font-size:9px;padding:7px 12px}
+  .floating-note{right:-2px;bottom:0;padding:10px 12px}
+  .sunburst{right:2%;top:-12px;font-size:42px}
+  .section{padding:54px 5%}
+  .intro-grid,.section-heading,.school-life,.contact{grid-template-columns:minmax(0,1fr);gap:14px}
+  .value-grid,.grade-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .value-card,.grade-grid article{min-width:0;padding:16px;min-height:0}
+  .value-card h3,.grade-grid h3{font-size:14px}
+  .value-card p,.grade-grid small{font-size:11px}
+  .activity-list{grid-template-columns:minmax(0,1fr);gap:10px}
+  .activity-list div{min-width:0}
+  .events-grid{grid-template-columns:minmax(0,1fr)}
+  .event-card{min-width:0;gap:10px;padding:13px}
+  .event-card>div:last-child{min-width:0}
+  .event-card h3{overflow-wrap:anywhere}
+  .memories-grid.real-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+  .memories-grid.real-gallery figure{min-width:0}
+  .memories-grid.real-gallery figure img{width:100%;height:auto!important;max-height:none;object-fit:contain!important}
+  .memories-grid.real-gallery figure figcaption{font-size:11px;padding:8px;overflow-wrap:anywhere}
+  .admissions{display:block;padding:55px 5%}
+  .admissions .hero-actions{max-width:100%}
+  .admission-stamp{display:none}
+  .enquiry-card{min-width:0;padding:18px}
+  input,select,textarea{font-size:16px} /* prevents mobile browser auto-zoom */
+  footer{padding:32px 5%}
+  .footer-links{flex-wrap:wrap}
+  .whatsapp-float{right:12px;bottom:12px;width:48px;height:48px}
+}
+@media(max-width:380px){
+  .topbar span:first-child{display:none}
+  .brand-name{font-size:10px}
+  .brand-name small{font-size:9px}
+  .hero h1{font-size:35px}
+  .hero-facts{grid-template-columns:1fr;gap:8px}
+  .hero-facts div{padding:0;border:0}
+  .value-grid,.grade-grid{grid-template-columns:minmax(0,1fr)}
+  .memories-grid.real-gallery{grid-template-columns:minmax(0,1fr)!important}
+}
