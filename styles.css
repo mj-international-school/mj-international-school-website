@@ -211,3 +211,42 @@ img{max-width:100%}
 .career-form .form-note{display:block;margin-top:12px;line-height:1.55;color:#75647e;font-weight:500}
 @media(max-width:800px){.career-application-layout{grid-template-columns:minmax(0,1fr)}.career-process{position:static}.career-process ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.career-process li{align-content:start}.career-form{max-width:none}}
 @media(max-width:600px){.career-process{padding:21px}.career-process h3{font-size:24px}.career-process ol{grid-template-columns:minmax(0,1fr);gap:0}.career-process li{grid-template-columns:1fr;gap:3px}.career-fields{grid-template-columns:minmax(0,1fr);gap:0}.career-form{padding:20px 16px}.career-roles h3{font-size:13px}.career-roles article>span{width:42px;height:42px}}
+
+/* Recruitment administration */
+.career-feedback{margin:12px 0 0;font-size:13px;font-weight:700;line-height:1.5}
+.career-feedback.success{color:#167548}.career-feedback.error{color:#b42338}
+.career-form button:disabled,.admin-primary:disabled{opacity:.65;cursor:wait}
+.careers-admin-page{min-height:100vh;background:linear-gradient(145deg,#f7efff,#f4f7ff);font-family:'DM Sans',Arial,sans-serif;color:#28123a}
+.admin-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px max(5vw,18px);background:#3d075e;color:#fff}
+.admin-header a{color:#fff;text-decoration:none;font-weight:800;font-size:13px}
+.admin-brand{letter-spacing:.04em}
+.admin-main{max-width:1120px;margin:34px auto;padding:0 18px 60px}
+.admin-login-card{max-width:440px;margin:8vh auto;background:#fff;border:1px solid #eadcf5;border-radius:22px;padding:30px;box-shadow:0 18px 55px #37104b16}
+.admin-eyebrow{font-size:10px;font-weight:900;letter-spacing:.16em;color:#a13bc6}
+.admin-login-card h1,.admin-title-row h1{font:800 30px/1.15 Manrope,Arial,sans-serif;margin:10px 0;color:#32114a}
+.admin-login-card>p,.admin-title-row p{color:#766783;font-size:14px}
+.admin-login-card label{display:block;margin:18px 0 12px;font-size:13px;font-weight:800}
+.admin-login-card input,.admin-toolbar input,.admin-toolbar select,.application-actions select{width:100%;padding:12px 13px;border:1px solid #e2d5ec;border-radius:10px;background:#fff;font:500 14px 'DM Sans',Arial,sans-serif;color:#32114a;margin-top:7px}
+.admin-primary{width:100%;border:0;border-radius:10px;background:linear-gradient(100deg,#68229a,#a13bc6);color:#fff;padding:14px;font-weight:800;cursor:pointer}
+.admin-feedback{min-height:20px;color:#b42338;font-size:13px}
+.admin-back{display:inline-block;margin-top:10px;color:#7d399f;font-size:13px;text-decoration:none}
+.admin-title-row{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+.admin-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #d9c5e8;background:#fff;color:#63248a;border-radius:9px;padding:10px 13px;text-decoration:none;font-weight:800;font-size:12px;cursor:pointer}
+.admin-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+.admin-stats article{background:#fff;border:1px solid #eee2f6;border-radius:14px;padding:17px;box-shadow:0 4px 15px #35104b08}
+.admin-stats span{display:block;color:#806f8d;font-size:12px}.admin-stats strong{display:block;color:#4a1766;font:800 27px Manrope;margin-top:8px}
+.admin-toolbar{display:grid;grid-template-columns:minmax(0,1fr) 180px auto;gap:10px;margin:22px 0}
+.admin-toolbar input,.admin-toolbar select{margin:0}
+.applications-list{display:grid;gap:13px}
+.application-card{background:#fff;border:1px solid #eadcf5;border-radius:16px;padding:18px;box-shadow:0 5px 18px #35104b08}
+.application-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.application-card h3{margin:0;color:#3c1457;font-size:18px}.application-card-top p{margin:5px 0 0;color:#86679a;font-size:13px}
+.application-status{display:inline-flex;background:#f2e7fb;color:#6a2691;padding:6px 10px;border-radius:30px;font-size:11px;font-weight:900}
+.application-details{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.application-details div{min-width:0;display:grid;gap:4px}.application-details b{font-size:10px;color:#947fa1;text-transform:uppercase;letter-spacing:.05em}.application-details span{font-size:13px;color:#38224a;overflow-wrap:anywhere}
+.application-note{grid-column:1/-1;background:#faf6fd;padding:12px;border-radius:9px;font-size:13px;color:#5e4b6b;white-space:pre-wrap}
+.application-actions{display:flex;align-items:center;gap:9px;padding-top:12px;border-top:1px solid #f0e7f5}
+.application-actions select{width:auto;min-width:160px;margin:0}
+.admin-muted{color:#806f8d;text-align:center;padding:28px;background:#fff;border-radius:14px}
+@media(max-width:700px){.admin-main{margin:18px auto}.admin-title-row{align-items:flex-start}.admin-title-row h1{font-size:24px}.admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-toolbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.admin-toolbar input{grid-column:1/-1}.admin-toolbar button{grid-column:1/-1}.application-details{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-header{align-items:flex-start;flex-direction:column}}
+@media(max-width:420px){.admin-login-card{padding:22px 18px}.application-card{padding:14px}.application-actions{align-items:stretch;flex-direction:column}.application-actions select{width:100%}}
