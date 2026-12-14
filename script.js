@@ -3,8 +3,10 @@ document.getElementById('career-application').addEventListener('submit',e=>{
  e.preventDefault();
  const d=new FormData(e.currentTarget);
  const resume=d.get('resume');
- const body=encodeURIComponent('Career application - M.J. International School\\nName: '+d.get('applicantName')+'\\nMobile: '+d.get('applicantPhone')+'\\nPosition: '+d.get('position')+'\\nQualification: '+d.get('qualification')+'\\nExperience: '+(d.get('experience')||'Not provided')+'\\nGender: '+d.get('gender')+'\\nExpected salary: '+d.get('expectedSalary')+'\\nAdditional details: '+(d.get('details')||'Not provided')+(resume&&resume.name?'\\nCV to attach: '+resume.name:'')); 
- window.open('https://wa.me/917870510510?text='+body,'_blank','noopener,noreferrer');
+ const body=encodeURIComponent('CAREER APPLICATION - M.J. INTERNATIONAL SCHOOL\\n\\nName: '+d.get('applicantName')+'\\nMobile: '+d.get('applicantPhone')+'\\nEmail: '+(d.get('applicantEmail')||'Not provided')+'\\nPosition: '+d.get('position')+'\\nQualification: '+d.get('qualification')+'\\nExperience: '+(d.get('experience')||'Not provided')+'\\nSubject expertise / skills: '+(d.get('expertise')||'Not provided')+'\\nGender: '+d.get('gender')+'\\nExpected monthly salary: ₹'+d.get('expectedSalary')+'\\nAdditional details: '+(d.get('details')||'Not provided')+(resume&&resume.name?'\\nCV to attach: '+resume.name:'' )+'\\n\\nSubmitted through: www.mjinterschool.co.in');
+ const whatsappUrl='https://wa.me/917870510510?text='+body;
+ const opened=window.open(whatsappUrl,'_blank','noopener,noreferrer');
+ if(!opened){window.location.href=whatsappUrl;}
 });
 const languageToggle=document.getElementById('language-toggle');
 let pageLanguage='en';
