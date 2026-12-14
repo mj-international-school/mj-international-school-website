@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#4b0878">
+<title>Careers Admin | M.J. International School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="careers-admin-page">
+<header class="admin-header"><a href="index.html" class="admin-brand">MJ ✦ M.J. INTERNATIONAL SCHOOL</a><a href="index.html#careers">View Careers Page ↗</a></header>
+<main class="admin-main">
+<section id="admin-login" class="admin-login-card">
+<div class="admin-eyebrow">RECRUITMENT MANAGEMENT</div><h1>Careers Dashboard</h1>
+<p>Sign in with your authorised school administrator account.</p>
+<form id="admin-login-form">
+<label>Email address<input name="email" type="email" autocomplete="username" required placeholder="Administrator email"></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Password"></label>
+<button class="admin-primary" type="submit">Sign in securely</button>
+<p id="login-feedback" class="admin-feedback" role="status" aria-live="polite"></p>
+</form>
+<a href="index.html" class="admin-back">← Back to school website</a>
+</section>
+<section id="admin-dashboard" hidden>
+<div class="admin-title-row"><div><div class="admin-eyebrow">M.J. INTERNATIONAL SCHOOL · SITAMARHI</div><h1>Recruitment Dashboard</h1><p id="admin-welcome">Applications and candidate follow-up</p></div><button id="admin-signout" class="admin-outline">Sign out</button></div>
+<div class="admin-stats"><article><span>Total applications</span><strong id="stat-total">0</strong></article><article><span>New</span><strong id="stat-new">0</strong></article><article><span>Shortlisted</span><strong id="stat-shortlisted">0</strong></article><article><span>Selected</span><strong id="stat-selected">0</strong></article></div>
+<div class="admin-toolbar"><input id="application-search" type="search" placeholder="Search name, mobile or position" aria-label="Search applications"><select id="status-filter" aria-label="Filter by status"><option value="">All statuses</option><option>New</option><option>Shortlisted</option><option>Interview</option><option>Selected</option><option>Rejected</option></select><button id="export-applications" class="admin-outline">Export CSV ↓</button></div>
+<div id="applications-list" class="applications-list"><p class="admin-muted">Loading applications…</p></div>
+<p id="dashboard-feedback" class="admin-feedback" role="status" aria-live="polite"></p>
+</section>
+</main>
+<script type="module" src="admin.js"></script>
+</body></html>
