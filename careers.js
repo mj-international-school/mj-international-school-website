@@ -42,11 +42,6 @@ if (form) {
       form.reset();
       feedback.textContent = "Thank you! Your application has been received. Application reference: " + result.id;
       feedback.className = "career-feedback success";
-      const resume = data.get("resume");
-      if (resume && resume.name) {
-        const msg = encodeURIComponent("Hello M.J. International School. I have submitted my career application. Reference: " + result.id + ". I am sending my CV as an attachment.");
-        window.open("https://wa.me/917870510510?text=" + msg, "_blank", "noopener,noreferrer");
-      }
     } catch (error) {
       console.error("Career application submission failed:", error);
       feedback.textContent = "We could not submit your application right now. Please try again or contact the school at 7870510510.";
